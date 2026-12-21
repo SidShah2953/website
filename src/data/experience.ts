@@ -16,7 +16,7 @@ export const ROLES: Role[] = [
     location: "New York, NY",
     skills: "Equity Research, Financial Modelling, Valuation, Financial Statement Analysis",
     items: [
-      "Support FinTech, digital assets and high-performance-computing infrastructure coverage, reporting to the senior analyst on the franchise.",
+      "Support the FinTech, digital assets and high-performance-computing infrastructure coverage, and report to the senior analyst on the franchise.",
     ],
   },
   {
@@ -27,8 +27,8 @@ export const ROLES: Role[] = [
     location: "Boston, MA",
     skills: "Python, Market Microstructure, Event Studies, Research",
     items: [
-      "Studied the market microstructure of decentralised-finance perpetual futures, building a multi-exchange dataset of 17 crypto, tokenised-equity and tokenised-commodity perpetuals and an endogenous event-detection method for markets with no opening bell. Published in the International Journal of Financial Studies (DOI:10.3390/ijfs14070178).",
-      "Compared robust risk proxies in constrained portfolio construction across nine U.S. sector ETFs and 27 years of data. Accepted at Risks (MDPI).",
+      "Studied the market microstructure of decentralised-finance perpetual futures. Built a dataset across several exchanges covering 17 crypto, tokenised-equity and tokenised-commodity perpetuals, and a method that finds events in the data itself, because these markets have no opening bell. Published in the International Journal of Financial Studies (DOI:10.3390/ijfs14070178).",
+      "Compared robust risk proxies for constrained portfolios across nine U.S. sector ETFs and 27 years of data. Accepted at Risks (MDPI).",
     ],
   },
   {
@@ -39,10 +39,10 @@ export const ROLES: Role[] = [
     location: "Boston, MA",
     skills: "Python, scikit-learn, Pandas, NumPy, PyTorch, TensorFlow, R, SQL, Git, Back-testing, Research",
     items: [
-      "Developed and back-tested proprietary trading strategies comparing Mean Absolute Deviation (MAD) vs. Markowitz mean-variance optimization across 9 sector ETFs, implementing risk-constrained portfolio construction and rebalancing algorithms with associated performance analytics including Sharpe ratios, MDD, and transaction cost analysis for alpha generation.",
-      "Conducted research on momentum-based trading strategies in crude oil ETFs and futures, developing long-short models yielding up to 19.9% annualized returns over an 18-year testing period. Published in Stocks & Commodities Magazine (September 2025).",
-      "Developed a strategy leveraging overnight silver returns to predict Bitcoin price movements, exhibiting lower drawdowns in a 10-year backtest. Published in Stocks & Commodities Magazine (June 2025).",
-      "Developed probabilistic framework to reduce computational overhead in model fine-tuning, using various distributions to estimate Random Forest performance, achieving less than 3% relative error size across varying configurations. Published as 'Estimating the Accuracy of a Bagged Ensemble' (DOI:10.5121/mlaij.2025.12106).",
+      "Built and back-tested proprietary trading strategies that compare Mean Absolute Deviation (MAD) with Markowitz mean-variance optimization across 9 sector ETFs. This covered risk-constrained portfolio construction, rebalancing rules, and performance analysis with Sharpe ratios, maximum drawdown and transaction costs.",
+      "Researched momentum trading strategies in crude oil ETFs and futures, and built long-short models with annualized returns of up to 19.9% over an 18-year test period. Published in Stocks & Commodities Magazine (September 2025).",
+      "Built a strategy that uses overnight silver returns to predict Bitcoin price moves, with lower drawdowns in a 10-year backtest. Published in Stocks & Commodities Magazine (June 2025).",
+      "Built a probabilistic framework that cuts the compute needed to fine-tune models. It uses several distributions to estimate Random Forest performance, with less than 3% relative error across configurations. Published as 'Estimating the Accuracy of a Bagged Ensemble' (DOI:10.5121/mlaij.2025.12106).",
     ],
   },
   {
@@ -53,8 +53,8 @@ export const ROLES: Role[] = [
     location: "Mumbai, India",
     skills: "Python, Microsoft Office (Excel, Word, PowerPoint), Jira, Confluence, Leadership",
     items: [
-      "Spearheaded the Maths Circle Initiative by RAM Foundation in India, leading a team of five overlooking data-driven business expansion and leveraging analysis of applicant data to identify high-potential markets for educational programs.",
-      "Implemented project management infrastructure using Jira, Confluence, and Slack to streamline task tracking, documentation, and communication between cross-functional teams.",
+      "Led the Maths Circle Initiative at RAM Foundation in India with a team of five. We used applicant data to find the markets with the most potential for new educational programs.",
+      "Set up Jira, Confluence and Slack so the teams could track tasks, keep documentation and talk to each other in one place.",
     ],
   },
   {
@@ -65,7 +65,7 @@ export const ROLES: Role[] = [
     location: "Mumbai, India",
     skills: "Python (PySpark), R, SQL, Microsoft Office (Advanced Excel & VBA, Word, PowerPoint), Stakeholder Communication",
     items: [
-      "Built a database of 6,000+ government-sponsored financial schemes, leveraging PySpark and pattern recognition on customer-level transaction data, to generate analytical insights and presented a revenue growth strategy that could 2x revenue.",
+      "Built a database of 6,000+ government-sponsored financial schemes using PySpark and pattern recognition on customer-level transaction data. Used it to present a revenue growth strategy that could double revenue.",
     ],
   },
   {
@@ -76,7 +76,7 @@ export const ROLES: Role[] = [
     location: "Mumbai, India",
     skills: "Quantitative Reasoning, Data Interpretation, Scientific Communication, Leadership and Mentorship",
     items: [
-      "Helped students prepare for the various stages leading up to the International Junior Science Olympiad.",
+      "Helped students prepare for each stage leading up to the International Junior Science Olympiad.",
     ],
   },
 ];

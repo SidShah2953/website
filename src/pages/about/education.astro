@@ -6,13 +6,13 @@ import formatDateFromJSON from "@/utils/formatDateFromJSON";
 import courses from "@/content/education/courses.json";
 import { DEGREES, LICENSES } from "@/data/education";
 ---
-<Shell title="Education | Siddhant Shah" description="Degrees, and the courses I took because I wanted to." canonical="/about/education/">
+<Shell title="Education | Siddhant Shah" description="My degrees, plus the courses I took just because I wanted to." canonical="/about/education/">
   <BreadcrumbSchema slot="head" items={[{ name: "Home", url: "/" }, { name: "About", url: "/about/" }, { name: "Education" }]} />
   <div class="page">
     <div class="wrap wrap--narrow">
       <p class="eyebrow crumb"><a href="/about/">About</a> <span>/</span> Education</p>
       <h1 class="h1">Education.</h1>
-      <p class="lede">Degrees, and the courses I took because I wanted to.</p>
+      <p class="lede">My degrees, plus the courses I took just because I wanted to.</p>
       <ul class="entries">
         {DEGREES.map((d) => <Entry {...d} />)}
       </ul>

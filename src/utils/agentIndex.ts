@@ -106,7 +106,7 @@ export function aboutMarkdown(): string {
       ...profiles().map((s) => `- ${s.label}: ${s.link}`),
     ].join("\n"),
     `## Summary`,
-    `Siddhant is an Equity Research Associate at Rosenblatt Securities in New York, supporting the FinTech and Digital Assets coverage: the firms, protocols and plumbing the sector is being built on. He came to markets from mathematics and data, and is most useful where the analysis needs something built first: a dataset, a model, or a tool that makes the work faster.`,
+    `Siddhant is an Equity Research Associate at Rosenblatt Securities in New York, supporting the FinTech and Digital Assets coverage, which means the companies, protocols and infrastructure the sector is built on. He came to markets from maths and data, so he is most useful when the analysis needs something built first, like a dataset, a model or a tool that makes the work faster.`,
     `Before markets his work was Bayesian inference, ensemble methods and statistical modelling, through a research assistantship at Boston University, along with systematic strategies and portfolio construction. For four years he taught maths and physics to students preparing for the International Junior Science Olympiad, and he has taught introductory options and financial mathematics at STEMS.`,
     `siddhants.com is his personal site, written in a personal capacity.`,
     `## Experience\n\n${roles.join("\n\n")}`,
