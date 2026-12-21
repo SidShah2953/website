@@ -45,7 +45,7 @@ const usedThemes = [...new Set(feed.flatMap(themesOf))]
   .sort((a, b) => a.label.localeCompare(b.label));
 ---
 <Shell title="Writing | Siddhant Shah"
-  description="Essays on finance, digital assets and technology, plus shorter notes."
+  description="Writing on crypto through a finance lens, including a series on Coinbase, plus older posts on machine learning and options."
   canonical="/blog/">
   <BreadcrumbSchema slot="head" items={[{ name: "Home", url: "/" }, { name: "Writing" }]} />
   <div class="page">
@@ -53,9 +53,10 @@ const usedThemes = [...new Set(feed.flatMap(themesOf))]
       <p class="eyebrow">Writing</p>
       <h1 class="h1">Everything, newest first.</h1>
       <p class="lede">
-        {posts} longer {posts === 1 ? "piece" : "pieces"} and {notes} shorter
-        {notes === 1 ? "note" : "notes"}. The long ones are worth your time. The
-        short ones are me thinking out loud.
+        {posts} {posts === 1 ? "piece" : "pieces"}{notes > 0 && ` and ${notes} short ${notes === 1 ? "note" : "notes"}`}.
+        Most of it is crypto through a finance lens, including a full series on
+        Coinbase. The older posts are on machine learning, Bayesian inference
+        and options.
       </p>
     </div>
 

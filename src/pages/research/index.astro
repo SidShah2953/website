@@ -10,14 +10,14 @@ const research = live(await getCollection("research"))
   .sort((a, b) => +b.data.publishedAt - +a.data.publishedAt);
 ---
 <Shell title="Research | Siddhant Shah"
-  description="Peer-reviewed research on trading strategies, statistical methods and mathematical modelling."
+  description="Research by Siddhant Shah on DeFi perpetual futures, portfolio risk, trading strategies, ensemble methods and mathematical modelling."
   canonical="/research/">
   <BreadcrumbSchema slot="head" items={[{ name: "Home", url: "/" }, { name: "Research" }]} />
   <div class="page">
     <div class="wrap wrap--narrow">
       <p class="eyebrow">Research</p>
       <h1 class="h1">Published work.</h1>
-      <p class="lede">Peer-reviewed papers on trading strategies, statistical methods and mathematical modelling. It's the same approach, used on four different subjects.</p>
+      <p class="lede">Papers and articles on DeFi perpetual futures, portfolio risk, trading strategies in crude oil and Bitcoin, Random Forest accuracy and, yes, the volume of a Greek vase.</p>
       <ul class="feed">
         {research.map((r) => (
           <li>
