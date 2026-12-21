@@ -45,7 +45,7 @@ const usedThemes = [...new Set(feed.flatMap(themesOf))]
   .sort((a, b) => a.label.localeCompare(b.label));
 ---
 <Shell title="Writing | Siddhant Shah"
-  description="Writing on crypto through a finance lens, including a series on Coinbase, plus older posts on machine learning and options."
+  description="Side quests in maths, data and code, plus finance and crypto pieces written before I joined Rosenblatt."
   canonical="/blog/">
   <BreadcrumbSchema slot="head" items={[{ name: "Home", url: "/" }, { name: "Writing" }]} />
   <div class="page">
@@ -54,9 +54,9 @@ const usedThemes = [...new Set(feed.flatMap(themesOf))]
       <h1 class="h1">Everything, newest first.</h1>
       <p class="lede">
         {posts} {posts === 1 ? "piece" : "pieces"}{notes > 0 && ` and ${notes} short ${notes === 1 ? "note" : "notes"}`}.
-        Most of it is crypto through a finance lens, including a full series on
-        Coinbase. The older posts are on machine learning, Bayesian inference
-        and options.
+        The finance and crypto pieces are from before I joined Rosenblatt. From
+        here on it's side quests. The oldest posts are on machine learning,
+        Bayesian inference and options.
       </p>
     </div>
 
