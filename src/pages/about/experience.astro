@@ -5,14 +5,14 @@ import Entry from "@/components/Entry.astro";
 import { ROLES } from "@/data/experience";
 ---
 <Shell title="Experience | Siddhant Shah"
-  description="Where I have worked and what I really did there."
+  description="Where I have worked and what I did there."
   canonical="/about/experience/">
   <BreadcrumbSchema slot="head" items={[{ name: "Home", url: "/" }, { name: "About", url: "/about/" }, { name: "Experience" }]} />
   <div class="page">
     <div class="wrap wrap--narrow">
       <p class="eyebrow crumb"><a href="/about/">About</a> <span>/</span> Experience</p>
       <h1 class="h1">Experience.</h1>
-      <p class="lede">Where I have worked and what I really did there.</p>
+      <p class="lede">Where I have worked and what I did there.</p>
       <ul class="entries">
         {ROLES.map((r) => (
           <Entry
